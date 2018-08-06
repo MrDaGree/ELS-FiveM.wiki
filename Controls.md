@@ -6,7 +6,7 @@ These may be wrong, especially for the controller section.
 * Q - Up 1 light stage
 * LCTRL + Q - Down 1 Light Stage
 * 1, 2, 3 - 3 siren tons
-* LCTRL + T - Takedown lights
+* LCTRL + = - Takedown lights
 * 9 - Up 1 pattern for primary
 * 8 - Up 1 pattern for secondary
 * 7 - Up 1 for traffic adviser
