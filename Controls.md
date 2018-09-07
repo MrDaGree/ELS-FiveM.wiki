@@ -16,7 +16,7 @@ These may be wrong, especially for the controller section.
 * Y - Toggle Warning Lights
 * U - Toggle Secondary Lights
 * L - Toggle Primary Lights
-* LCTRL + P
+* LCTRL + P - Toggle panel
 
 (Controller)
 
