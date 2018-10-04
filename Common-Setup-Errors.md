@@ -6,6 +6,9 @@ https://www.xmlvalidation.com/
 ### Does your els start up look like this? http://prntscr.com/icwmub
 If so run the xml in a xml parser. To know what XMl is broken look at the last loaded XML, the one right after that is the broken one. If it does not show that there is a xml loading before it then its the first one! https://www.xmlvalidation.com/
 
+### Help, my lights look like shit/just textures flashing
+Install visual mods.
+
 ### It just not working, setup is correct
 Are you on a linux machine? Zap hosting is considered a linux host. If so follow the directions below.
 
