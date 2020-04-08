@@ -20,8 +20,10 @@ Here is an example for if you have in your 'vcf' folder:
 - AmbULANCE.xml
 - POLiceCARR53.xml
 
-vcf_files {
+```lua
+vcf_files = {
     "PoLiCE.xml",
     "AmbULANCE.xml",
     "POLiceCARR53.xml"
 }
+```
